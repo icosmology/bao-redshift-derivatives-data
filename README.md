@@ -1,6 +1,6 @@
 # Redshift derivatives of the BAO distances from DESI DR1
 
-G.-B. Zhao, *Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations* (in preparation).
+G.-B. Zhao, *Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations* (https://arxiv.org/abs/2612.40422).
 
 **Version 2 · 22 December 2026 · Prepublication data.** The covariance integrals use the observer as the origin for the pair line of sight. Both distance bases below come from the same posterior draws.
 
